@@ -7,21 +7,21 @@
     "./read-entries": "./src/read-entries.ts"
   },
   "dependencies": {
-    "@headless-tree/core": "1.8.0",
+    "@headless-tree/core": "1.8.1",
     "@lvce-editor/assert": "1.11.0",
-    "@lvce-editor/constants": "5.31.1",
+    "@lvce-editor/constants": "5.33.0",
     "@lvce-editor/i18n": "2.11.0",
-    "@lvce-editor/rpc": "6.23.0",
-    "@lvce-editor/rpc-registry": "9.66.5",
+    "@lvce-editor/rpc": "6.27.0",
+    "@lvce-editor/rpc-registry": "9.70.0",
     "@lvce-editor/verror": "1.7.0",
-    "@lvce-editor/viewlet-registry": "5.13.1",
-    "@lvce-editor/virtual-dom": "11.25.0",
-    "@lvce-editor/virtual-dom-worker": "11.25.0",
-    "@pierre/trees": "1.0.0-beta.6",
+    "@lvce-editor/viewlet-registry": "5.16.0",
+    "@lvce-editor/virtual-dom": "11.25.4",
+    "@lvce-editor/virtual-dom-worker": "11.25.4",
+    "@pierre/trees": "1.4.0",
     "jquery": "3.7.1",
     "jstree": "3.3.17",
     "react": "19.3.1",
-    "react-arborist": "4.0.1",
+    "react-arborist": "5.3.0",
     "react-dnd": "16.0.1",
     "react-dnd-html5-backend": "16.0.1",
     "react-dom": "19.3.1"
@@ -29,7 +29,7 @@
   "devDependencies": {
     "@types/jquery": "4.0.1",
     "@types/jstree": "3.3.46",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0"
   }
 }

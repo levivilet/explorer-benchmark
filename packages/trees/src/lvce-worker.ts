@@ -18,6 +18,11 @@ let hostFailure: Error | undefined
       if (args[0] !== '/workspace') throw new Error(`Unexpected directory ${args[0]}`)
       return await readEntries(fixtureState)
     }
+    // The static fixture changes only when the benchmark load state changes, so the version tracks that state.
+    case 'FileSystem.getDirectoryVersion': {
+      if (args[0] !== '/workspace') throw new Error(`Unexpected directory ${args[0]}`)
+      return `benchmark-${fixtureState}`
+    }
     default: throw new Error(`Unsupported host RPC: ${method}`)
   }
   } catch (error) { hostFailure = error instanceof Error ? error : new Error(String(error)); throw error }

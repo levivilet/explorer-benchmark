@@ -1,24 +1,24 @@
 {
   "lvce": {
     "repository": "https://github.com/lvce-editor/explorer-view",
-    "commit": "5339c830e7811817057d15efeba8ed828c9d9c0b",
-    "url": "https://api.github.com/repos/lvce-editor/explorer-view/tarball/5339c830e7811817057d15efeba8ed828c9d9c0b",
-    "sha256": "68c7b634c12f8e71e4f7e6decd1c4586972a3ea64fc869dc89f6fccdb3743553"
+    "commit": "2000e5bb392d1c375ed35749cd159d0db633a6cf",
+    "url": "https://api.github.com/repos/lvce-editor/explorer-view/tarball/2000e5bb392d1c375ed35749cd159d0db633a6cf",
+    "sha256": "19ca345ba392940f2f58372d22d218c2635deef7631438e00df45e327cb2c715"
   },
   "pierre": {
     "repository": "https://github.com/pierrecomputer/pierre",
     "package": "@pierre/trees",
-    "version": "1.0.0-beta.6"
+    "version": "1.4.0"
   },
   "arborist": {
     "repository": "https://github.com/brimdata/react-arborist",
     "package": "react-arborist",
-    "version": "4.0.1"
+    "version": "5.3.0"
   },
   "headless": {
     "repository": "https://github.com/lukasbach/headless-tree",
     "package": "@headless-tree/core",
-    "version": "1.8.0"
+    "version": "1.8.1"
   },
   "jstree": {
     "repository": "https://github.com/vakata/jstree",
